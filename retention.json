@@ -1,0 +1,28 @@
+{
+  "policy": {
+    "minimum_days_after_retirement": 30,
+    "obsolete_asset_cap_bytes": 209715200,
+    "automatic_deletion": false
+  },
+  "current_candidate": "tr02-e645b3c0dd7fc063",
+  "legacy": {
+    "commit": "5bb9d4c1560822b77251dffbc5209aed6741b6b7",
+    "paths": [
+      "game.js",
+      "styles.css",
+      "assets/",
+      "vendor/"
+    ],
+    "retired_at": "2026-12-20T15:35:35.482449+00:00",
+    "supported": true
+  },
+  "releases": [
+    {
+      "id": "tr02-e645b3c0dd7fc063",
+      "bytes": 7223460,
+      "retired_at": null,
+      "supported": true
+    }
+  ],
+  "conflict_action": "Report cap conflicts; never delete current or supported dependencies. Set retirement timestamps at actual publication. Retain at least 30 days after retirement."
+}

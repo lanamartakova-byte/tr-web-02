@@ -1,0 +1,25 @@
+{
+  "id": "tr02-e645b3c0dd7fc063",
+  "files": {
+    "game.js": "f7d63419d1d4e372b524dda48b2d538b6a876920a0b391cc19c4d387c1995449",
+    "styles.css": "37cc0010b1e724a4116c7432120b801e9ea0c563887a64a8273eca562da56426",
+    "bootstrap.js": "aea195773bf6ad0443dc7e075fb9e7b2bd0d167070f402cec3e451e0efdeaddf",
+    "resources.js": "f4a995e6fd64b67c6e31565c38f85d27f5504e79bb8a776497b708098ab088c4",
+    "assets/characters/skater_ride.gif": "79da739f186f3e01e5b4cea6107af4df7cf5f5d0eb6e142eb6de27b8c1442c35",
+    "assets/collectibles/crystal.webp": "a0ee98d1891c6f1ef9a8a042b61fa285a35d0e05019216114e288a498efe9072",
+    "assets/collectibles/extra_life.webp": "88b5c8c97d0db8a504baedd1981fc9a764ee338a1ede098d5083a4bebc84b4d8",
+    "assets/environment/game1/street_lamp_01.webp": "c4d7abbe142c70ff3e074b2b914482f4696256893d463d7b91361a4ae4669ebf",
+    "assets/environment/game1/tree_01.webp": "9cf45da343f3ff415cb40907fbfb176ca5ee67a504f56282e9176b07ad8f313e",
+    "assets/obstacles/bicycle.webp": "1d78a23c5d143a10771f396f53e4493ab821649e1a73b5fcad18070818878bbc",
+    "assets/obstacles/trash_bag.webp": "6b436e5b06c60dfe8520b1b9daec65ce79a9779be58c22fde2bf4fdbb2a92ed8",
+    "assets/sounds/collision.wav": "2da77832ddcce963fd18607c1be61f0f0439533c230efafa4f8803eaebee5afa",
+    "assets/sounds/extra_life.wav": "dfa447d84e4bf69b2cb33b69744a254f0dfd3a11009ae7455f21f8e984658fe2",
+    "assets/sounds/gate_select.wav": "a005358f8c4fb840649303cce5e79c2996b6965a1c08409d0b91da2c418d4a30",
+    "assets/sounds/jump.wav": "175e5508bfa9edce21900f273ef7896a45f1902e30b8f7575d8be8fde37d1161",
+    "assets/sounds/music_game2.mp3": "53a38430d6d67004dda4c43fabf7b5780ed8398a8dd27fbf9b3464b9cd103c80",
+    "assets/sounds/star_collect.wav": "429c4d316d6269a8b66e97698d560f0fde01fb48dbd5ab794208ec5215e897f6",
+    "assets/ui/start/rules_screen_02.webp": "839ae21c16a073da082a698e9117714a770c1d247843171dfbbd25593ea606f5",
+    "assets/ui/start/title_screen_02.webp": "93a588ece549f2810a1786c023df47b243f9f3b7a1850d3d754cb2bc0e639247",
+    "vendor/three.module.min.js": "f7cee3c7533449a1505cc12cb5128b89e3d4fd3d7ea62b05f9f5464a217472ee"
+  }
+}
